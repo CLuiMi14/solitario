@@ -1,0 +1,2 @@
+# solitario
+solitario LuiLab (PWA)
